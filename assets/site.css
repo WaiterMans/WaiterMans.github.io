@@ -650,7 +650,7 @@ td:first-child { color: var(--paper-ink); }
 }
 
 .simulation-section .page-width {
-  width: min(1740px, calc(100% - 20px));
+  width: min(1640px, calc(100% - 48px));
 }
 
 .simulation-section .sim-matrix {
@@ -819,6 +819,27 @@ body {
   gap: 30px 28px;
 }
 
+.robustness-plot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 28px;
+  margin-top: 28px;
+}
+
+.robustness-plot-card {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.robustness-plot-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .robustness-row[data-group="real"] .robustness-row-grid {
   grid-template-columns: minmax(0, 1fr);
   max-width: 900px;
@@ -846,7 +867,8 @@ body {
   }
 
   .robustness-row-grid,
-  .robustness-row[data-group="real"] .robustness-row-grid {
+  .robustness-row[data-group="real"] .robustness-row-grid,
+  .robustness-plot-grid {
     grid-template-columns: 1fr;
     gap: 16px;
   }

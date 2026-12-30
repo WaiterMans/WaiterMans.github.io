@@ -79,15 +79,20 @@
     return card;
   }
 
-  function makeRobustnessFigure(imagePath, alt) {
-    const figure = document.createElement("figure");
-    figure.className = "robustness-figure";
-    const image = document.createElement("img");
-    image.src = cacheBust(imagePath);
-    image.alt = alt;
-    image.loading = "lazy";
-    figure.append(image);
-    return figure;
+  function makeRobustnessPlotGrid(entries) {
+    const grid = document.createElement("div");
+    grid.className = "robustness-plot-grid";
+    entries.forEach(({ imagePath, alt }) => {
+      const figure = document.createElement("figure");
+      figure.className = "robustness-plot-card";
+      const image = document.createElement("img");
+      image.src = cacheBust(imagePath);
+      image.alt = alt;
+      image.loading = "lazy";
+      figure.append(image);
+      grid.append(figure);
+    });
+    return grid;
   }
 
   function renderRealMatrix(manifest) {
@@ -206,16 +211,16 @@
       grid.append(...group.entries.map(({ entry }) => makeVideoCard(entry, "robustness")));
       row.append(heading, grid);
       if (group.id === "standing") {
-        row.append(makeRobustnessFigure(
-          "media/sim2sim/robustness-curves.png",
-          "Standing disturbance response curves"
-        ));
+        row.append(makeRobustnessPlotGrid([
+          { imagePath: "media/sim2sim/robustness/robustness-torso-push-curves.png", alt: "Standing torso push response curves" },
+          { imagePath: "media/sim2sim/robustness/robustness-tray-edge-push-curves.png", alt: "Standing tray-edge push response curves" }
+        ]));
       }
       if (group.id === "walking") {
-        row.append(makeRobustnessFigure(
-          "media/sim2sim/robustness-walk03-curves.png",
-          "Walking disturbance response curves"
-        ));
+        row.append(makeRobustnessPlotGrid([
+          { imagePath: "media/sim2sim/robustness/robustness-walk03-torso-push-curves.png", alt: "Walking torso push response curves" },
+          { imagePath: "media/sim2sim/robustness/robustness-walk03-tray-edge-push-curves.png", alt: "Walking tray-edge push response curves" }
+        ]));
       }
       return row;
     }));

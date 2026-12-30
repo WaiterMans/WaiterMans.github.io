@@ -267,7 +267,7 @@
       "id": "torso-push",
       "label": "Standing · Torso push",
       "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 4.0 s. The robot stands before the disturbance.",
-      "video": "media/sim2sim/robustness-torso-push.mp4",
+      "video": "media/sim2sim/robustness/robustness-torso-push.mp4",
       "poster": "media/sim2sim/robustness-torso-push.jpg",
       "video_sha256": "683375e373f5db600069d5772c914a694ef5cf7394f4e7d2b19426dfe9baadb7",
       "poster_sha256": "4c6059f3b0a6984dfdb2bcb82d3b4c21098fa885244aca094576ae9720b9e279",
@@ -302,7 +302,7 @@
       "id": "tray-edge-push",
       "label": "Standing · Tray-edge push",
       "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 4.0 s. The robot stands before the disturbance.",
-      "video": "media/sim2sim/robustness-tray-edge-push.mp4",
+      "video": "media/sim2sim/robustness/robustness-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-tray-edge-push.jpg",
       "video_sha256": "e6a628afa5e3f310dcf67093b6d65b1f00d7fcb9f67ec45e7c79f36e753351f9",
       "poster_sha256": "3ba064bf94795651644bd350b8df0a2416001c2e727c642d121d58adb95906a6",
@@ -337,7 +337,7 @@
       "id": "walk03-torso-push",
       "label": "Walking · Torso push",
       "description": "Measured flat-ground Stage 3 simulation with fixed forward walking and target-point yaw guidance. A body-frame lateral torso push is applied at t = 4.0 s.",
-      "video": "media/sim2sim/robustness-walk03-torso-push.mp4",
+      "video": "media/sim2sim/robustness/robustness-walk03-torso-push.mp4",
       "poster": "media/sim2sim/robustness-walk03-torso-push.jpg",
       "mass_kg": 0.6,
       "status": "recorded",
@@ -373,7 +373,7 @@
       "id": "walk03-tray-edge-push",
       "label": "Walking · Tray-edge push",
       "description": "Measured flat-ground Stage 3 simulation with fixed forward walking and target-point yaw guidance. A body-frame lateral tray-edge push is applied at t = 4.0 s.",
-      "video": "media/sim2sim/robustness-walk03-tray-edge-push.mp4",
+      "video": "media/sim2sim/robustness/robustness-walk03-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-walk03-tray-edge-push.jpg",
       "mass_kg": 0.6,
       "status": "recorded",
@@ -407,13 +407,33 @@
     }
   ],
   "robustness_plot": {
-    "image": "media/sim2sim/robustness-curves.png",
-    "image_sha256": "8e85d2ba152bc49fd0b9bf51bad04c23e7c78943ee08b1d61153f79096b49862",
-    "description": "Measured response curves from an 8 s flat-ground Stage 3 MuJoCo rollout with a standing command. The disturbance is applied at t = 4 s."
+    "images": [
+      {
+        "image": "media/sim2sim/robustness/robustness-torso-push-curves.png",
+        "image_sha256": "dd5d5b225a29c37b471af29bb0ee5621ec64c7a895b5dba74e90b4a8676c0065",
+        "label": "Torso push"
+      },
+      {
+        "image": "media/sim2sim/robustness/robustness-tray-edge-push-curves.png",
+        "image_sha256": "83b4174b2f1b68208d09be925a4fa4efaaac2b260ab75bb2ffec78f728e321d0",
+        "label": "Tray-edge push"
+      }
+    ],
+    "description": "Measured standing response curves from an 8 s flat-ground Stage 3 MuJoCo rollout. The disturbance is applied at t = 4 s."
   },
   "robustness_walking_plot": {
-    "image": "media/sim2sim/robustness-walk03-curves.png",
-    "image_sha256": "a5a02d5db366e964475e31435a338701886450fc4d2bd1204c118ce974f02dfe",
-    "description": "Measured response curves from an 8 s flat-ground Stage 3 MuJoCo rollout with fixed forward walking and target-point yaw guidance. The disturbance is applied at t = 4 s."
+    "images": [
+      {
+        "image": "media/sim2sim/robustness/robustness-walk03-torso-push-curves.png",
+        "image_sha256": "de78faa31e03145a657644016cd7def1666a271052bece1c0456d392d8fd88a0",
+        "label": "Torso push"
+      },
+      {
+        "image": "media/sim2sim/robustness/robustness-walk03-tray-edge-push-curves.png",
+        "image_sha256": "d3247ce7b283568be6d91e9144b00058c7e441d5370181851740a126654c0d5c",
+        "label": "Tray-edge push"
+      }
+    ],
+    "description": "Measured walking response curves from an 8 s flat-ground Stage 3 MuJoCo rollout with target-point yaw guidance. The disturbance is applied at t = 4 s."
   }
 }
