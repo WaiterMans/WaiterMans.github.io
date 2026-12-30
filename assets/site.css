@@ -1,6 +1,6 @@
 @font-face { font-family: "Google Sans"; src: url("fonts/GoogleSans-Latin.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
 @font-face { font-family: "Noto Sans"; src: url("fonts/NotoSans-Latin.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
-:root { --paper: #fff; --warm: #f5f7f8; --ink: #1c252c; --muted: #697780; --faint: #8b979e; --line: #d8dfe2; --blue: #1674b6; --blue-dark: #0d3049; --orange: #c06b3d; --dark: #0b1923; --dark-line: #304a59; --max: 1160px; --shadow: 0 18px 50px rgba(21, 42, 52, .12); }
+:root { --paper: #fff; --warm: #f5f7f8; --ink: #1c252c; --muted: #697780; --faint: #8b979e; --line: #d8dfe2; --blue: #1674b6; --blue-dark: #0d3049; --orange: #c06b3d; --dark: #0b1923; --dark-line: #304a59; --max: 1160px; --shadow: 0 18px 50px rgba(21, 42, 52, .12); --title-gradient: linear-gradient(120deg, #ffd77e 0%, #ff9a62 43%, #75d1dc 100%); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font-family: "Noto Sans", system-ui, sans-serif; line-height: 1.55; }
@@ -29,7 +29,7 @@ figcaption a:hover { color: var(--blue); }
 .hero-cover-content { position: relative; z-index: 1; width: min(1160px, calc(100% - 64px)); margin: 0 auto; padding: 112px 20px 88px; text-align: center; }
 .eyebrow { margin: 0; color: #d8a079; font-size: 11px; font-weight: 800; letter-spacing: .16em; line-height: 1.4; text-transform: uppercase; }
 .hero-cover h1 { max-width: 1110px; margin: 16px auto 20px; font-family: "Google Sans", sans-serif; font-size: clamp(30px, 4.6vw, 63px); font-weight: 800; letter-spacing: -.055em; line-height: 1.03; }
-.hero-cover h1 strong { display: block; color: #f5a467; background: linear-gradient(120deg, #ffd77e 0%, #ff9a62 43%, #75d1dc 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 10px 26px rgba(4,15,22,.45)); font-size: clamp(62px, 9vw, 122px); font-style: italic; font-weight: 800; letter-spacing: .015em; line-height: .95; }
+.hero-cover h1 strong { display: block; color: #f5a467; background: var(--title-gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 10px 26px rgba(4,15,22,.45)); font-size: clamp(62px, 9vw, 122px); font-style: italic; font-weight: 800; letter-spacing: .015em; line-height: .95; }
 .hero-cover h1 span { display: block; max-width: 1140px; margin: 20px auto 0; color: #f3f4ec; font-size: clamp(24px, 3.05vw, 46px); letter-spacing: -.055em; line-height: 1.1; text-shadow: 0 4px 22px rgba(3,12,18,.44); white-space: nowrap; }
 .hero-authors { max-width: 1080px; margin: 0 auto 12px; color: #f4f5ef; font-size: 18px; font-weight: 600; line-height: 1.75; }
 .hero-authors sup, .hero-affiliations sup { font-size: .7em; vertical-align: super; }
@@ -512,8 +512,13 @@ td:first-child { color: var(--paper-ink); }
 .overview-meta h1 strong {
   display: block;
   color: var(--paper-accent);
+  background: var(--title-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-size: 1.35em;
   font-style: italic;
+  filter: drop-shadow(0 8px 18px rgba(20, 48, 55, .12));
 }
 
 .overview-meta h1 span {

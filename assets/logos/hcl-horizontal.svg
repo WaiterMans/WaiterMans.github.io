@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" role="img" aria-labelledby="title">
+  <title>HCL</title>
+  <defs>
+    <linearGradient id="hcl-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d63b5"/>
+      <stop offset="1" stop-color="#0a4c97"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#hcl-blue)">
+    <path d="M18 8h48v49h62V8h48v130h-48V91H66v47H18z"/>
+    <path d="M331 8h-89c-43 0-72 27-72 65s29 65 72 65h89v-35h-76c-21 0-34-11-34-30s13-30 34-30h76z"/>
+    <path d="M326 8h48v95h96v35H326z"/>
+  </g>
+</svg>
