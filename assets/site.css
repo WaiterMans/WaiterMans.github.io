@@ -778,6 +778,14 @@ body {
   line-height: 1.25;
 }
 
+.robustness-section #robustness-grid .video-card:nth-child(odd) .video-card-caption h4 {
+  color: #d5682a;
+}
+
+.robustness-section #robustness-grid .video-card:nth-child(even) .video-card-caption h4 {
+  color: #2864c0;
+}
+
 .robustness-section #robustness-grid .video-card-caption p {
   color: var(--paper-muted);
 }
