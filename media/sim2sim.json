@@ -269,8 +269,8 @@
       "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
       "video": "media/sim2sim/robustness-torso-push.mp4",
       "poster": "media/sim2sim/robustness-torso-push.jpg",
-      "video_sha256": "36c472d9795548fcf6605a1a9adc07f6c4410c3884c3177687a277c83304d2fe",
-      "poster_sha256": "a3aa2ebc33fb155d5c9c219fd5d1f8afc647d4a890a88f268f0c452e2af6c30d",
+      "video_sha256": "6ab1e45337c8b131790b750222fd1a92faa24bb03996a325ad0555783a98ab79",
+      "poster_sha256": "d8214e36cb6422b22d2d6d48bb2c3c7d9fa50e9c28aa757d220575028e63cd0e",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-torso-push-metrics.csv",
@@ -301,12 +301,12 @@
       "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
       "video": "media/sim2sim/robustness-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-tray-edge-push.jpg",
-      "video_sha256": "e7c05cb55f5f4a9624593938e59494afbe6b50347af6322f6325b6a739f3ee78",
-      "poster_sha256": "ca092e344af8c99c30f764d87e5fb266efea824d98b61c34bda36f817296efeb",
+      "video_sha256": "40ad18b8aebca8475530c14132b13b96a3b5d815445086b2e00e43bc3266ceba",
+      "poster_sha256": "a71c993ddc748a2bc45cdf4936e0d8815b0570f7ad5433cf425c8414646bd9d9",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-tray-edge-push-metrics.csv",
-      "metrics_sha256": "52b4303eb93ea9e564e51fc84482e78d75994c45caf0978446280434981455de",
+      "metrics_sha256": "9af2641fbb69299ab5f2606de128c18169b4917d9e4ce959aba648c668b6c54c",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -324,13 +324,13 @@
       "push_frame": "body",
       "push_velocity_body_mps": [
         0.0,
-        4.0
+        4.8
       ]
     }
   ],
   "robustness_plot": {
     "image": "media/sim2sim/robustness-curves.png",
-    "image_sha256": "f666ba749202c4ddbc7aa38f7539e52fa1211c8eaf8ecb9015c9a0deab17beaf",
+    "image_sha256": "79be476c334130412cc8eaceff8fabe1024a74bff783b6ef5b876b6b3a94e6bf",
     "description": "Measured response curves from paired 14 s flat-ground Stage 3 MuJoCo rollouts with a 0.60 kg box and a 0 m/s standing command. Tilt curves are shown relative to the pre-push median, with raw samples and a moving mean."
   }
 }
