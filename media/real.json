@@ -2,11 +2,11 @@
   "schema_version": 2,
   "generated_utc": "2026-12-28T11:45:00.869668+00:00",
   "main": {
-    "video": "media/real/main.mp4",
-    "poster": "media/real/main.jpg",
-    "video_sha256": "a615cfb0c0850f0ce15666aa3deae4a6a2fb9333c6205811b6593d9827203a4d",
-    "poster_sha256": "2427d5085c0c933781c8334a7a6ccf154702154e702d95f83ca6ce157fcb5bcb",
-    "duration_s": 114.64,
+    "video": "media/real/WaiterMan.mp4",
+    "poster": "media/real/WaiterMan.jpg",
+    "video_sha256": "bd3fd9399ecf6f6a6b22dd23196feefe9a34736f648586b4d12cb82ea090c10b",
+    "poster_sha256": "8925372d9bd0ef69ea8d55b86fab212f0b647716a1e5a422d2f1843998df7d2e",
+    "duration_s": 113.9,
     "content_note": "Supplied WaiterMan demonstration montage. Use the 2Real matrix below for the separated real-robot payload clips.",
     "status": "published"
   },
