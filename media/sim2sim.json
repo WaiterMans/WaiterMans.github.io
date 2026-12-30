@@ -265,7 +265,7 @@
   "robustness": [
     {
       "id": "torso-push",
-      "label": "Torso lateral push",
+      "label": "Standing · Torso push",
       "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
       "video": "media/sim2sim/robustness-torso-push.mp4",
       "poster": "media/sim2sim/robustness-torso-push.jpg",
@@ -274,17 +274,19 @@
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-torso-push-metrics.csv",
-      "metrics_sha256": "5d15afeb22fce863f12dccfeec861ec505d07673d2943c63f79d7c83c03ed0cc",
+      "metrics_sha256": "c10b824e543f6e71aa9dcd9797a1adf3dc3fe2bf36a21276a563c1ee738810f7",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
         "object_tilt_deg",
-        "tray_tilt_deg",
+        "tray_rel_x_m",
+        "tray_rel_y_m",
+        "tray_rel_z_m",
         "command_tracking_error_mps",
         "command_speed_mps",
         "robot_speed_mps",
         "object_tilt_delta_deg",
-        "tray_tilt_delta_deg"
+        "tray_displacement_m"
       ],
       "route": "flat ground",
       "command_speed_mps": 0.0,
@@ -297,7 +299,7 @@
     },
     {
       "id": "tray-edge-push",
-      "label": "Tray-edge lateral push",
+      "label": "Standing · Tray-edge push",
       "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
       "video": "media/sim2sim/robustness-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-tray-edge-push.jpg",
@@ -306,17 +308,19 @@
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-tray-edge-push-metrics.csv",
-      "metrics_sha256": "9af2641fbb69299ab5f2606de128c18169b4917d9e4ce959aba648c668b6c54c",
+      "metrics_sha256": "301f9810470d34c065ebda2920a71bcaf944949c1c2b289bb5abb409be8d94d0",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
         "object_tilt_deg",
-        "tray_tilt_deg",
+        "tray_rel_x_m",
+        "tray_rel_y_m",
+        "tray_rel_z_m",
         "command_tracking_error_mps",
         "command_speed_mps",
         "robot_speed_mps",
         "object_tilt_delta_deg",
-        "tray_tilt_delta_deg"
+        "tray_displacement_m"
       ],
       "route": "flat ground",
       "command_speed_mps": 0.0,
@@ -326,11 +330,84 @@
         0.0,
         4.8
       ]
+    },
+    {
+      "id": "walk03-torso-push",
+      "label": "0.3 m/s walk · Torso push",
+      "description": "Measured flat-ground Stage 3 simulation walking at 0.30 m/s with a body-frame lateral push at the torso at t = 7.0 s.",
+      "video": "media/sim2sim/robustness-walk03-torso-push.mp4",
+      "poster": "media/sim2sim/robustness-walk03-torso-push.jpg",
+      "mass_kg": 0.6,
+      "status": "recorded",
+      "metrics": "media/sim2sim/robustness-walk03-torso-push-metrics.csv",
+      "metrics_columns": [
+        "time_s",
+        "time_from_push_s",
+        "object_tilt_deg",
+        "tray_rel_x_m",
+        "tray_rel_y_m",
+        "tray_rel_z_m",
+        "command_tracking_error_mps",
+        "command_speed_mps",
+        "robot_speed_mps",
+        "object_tilt_delta_deg",
+        "tray_displacement_m"
+      ],
+      "route": "flat ground",
+      "command_speed_mps": 0.3,
+      "push_time_s": 7.0,
+      "push_frame": "body",
+      "push_velocity_body_mps": [
+        0.0,
+        -0.75
+      ],
+      "video_sha256": "fabaf944022e2fdabff99c960c53a589867a70207c9b20ca236187398001a127",
+      "poster_sha256": "fb01f612a2057fbd0bf4bdca990de8936dbd0272e0475caf40cc7a95bf8fb9e2",
+      "metrics_sha256": "2e3adba1efa2a88fdafb3de793db269cfbe2d610913584b276508026da9a4fca"
+    },
+    {
+      "id": "walk03-tray-edge-push",
+      "label": "0.3 m/s walk · Tray-edge push",
+      "description": "Measured flat-ground Stage 3 simulation walking at 0.30 m/s with a body-frame lateral push at the tray edge at t = 7.0 s.",
+      "video": "media/sim2sim/robustness-walk03-tray-edge-push.mp4",
+      "poster": "media/sim2sim/robustness-walk03-tray-edge-push.jpg",
+      "mass_kg": 0.6,
+      "status": "recorded",
+      "metrics": "media/sim2sim/robustness-walk03-tray-edge-push-metrics.csv",
+      "metrics_columns": [
+        "time_s",
+        "time_from_push_s",
+        "object_tilt_deg",
+        "tray_rel_x_m",
+        "tray_rel_y_m",
+        "tray_rel_z_m",
+        "command_tracking_error_mps",
+        "command_speed_mps",
+        "robot_speed_mps",
+        "object_tilt_delta_deg",
+        "tray_displacement_m"
+      ],
+      "route": "flat ground",
+      "command_speed_mps": 0.3,
+      "push_time_s": 7.0,
+      "push_frame": "body",
+      "push_velocity_body_mps": [
+        0.0,
+        4.4
+      ],
+      "video_sha256": "9e3dfec283a3500c64468b51fed849473b3da3d36ad6ff15f5b857bcbd340463",
+      "poster_sha256": "3fe56ce264c35c1270e814666739182a9ea76a01f4385b385d334bc8a24283e2",
+      "metrics_sha256": "37bdd234818f5f7f26fb7e50f551874df495b8882b9f533f6d13a13122d10757"
     }
   ],
   "robustness_plot": {
     "image": "media/sim2sim/robustness-curves.png",
-    "image_sha256": "79be476c334130412cc8eaceff8fabe1024a74bff783b6ef5b876b6b3a94e6bf",
-    "description": "Measured response curves from paired 14 s flat-ground Stage 3 MuJoCo rollouts with a 0.60 kg box and a 0 m/s standing command. Tilt curves are shown relative to the pre-push median, with raw samples and a moving mean."
+    "image_sha256": "553decdd4ac913b9103c4fb2bdba187972fa00d65625d39e19fad0011884cb55",
+    "description": "Measured response curves from a 14 s flat-ground Stage 3 MuJoCo rollout with a 0 m/s standing command. The chart reports object tilt change, tray displacement in the torso frame, and speed tracking error."
+  },
+  "robustness_walking_plot": {
+    "image": "media/sim2sim/robustness-walk03-curves.png",
+    "image_sha256": "a463b3af44e92fcfc91b4e1356bfd5b4d7d74e48c43d3f96c842e84f624f8a99",
+    "description": "Measured response curves from a 14 s flat-ground Stage 3 MuJoCo rollout with a 0.30 m/s walking command. Tray displacement is measured in the torso frame."
   }
 }
