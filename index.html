@@ -61,7 +61,17 @@
       <div class="real-matrix" id="real-matrix" aria-label="Real-world payload and route matrix"><p class="loading-state">Loading real-world matrix…</p></div>
     </section>
 
-    <section class="section simulation-section" id="simulation" aria-labelledby="simulation-title"><div class="page-width"><div class="section-heading"><div><p class="eyebrow">Simulation</p><h2 id="simulation-title">Simulation experiments</h2></div></div><div class="sim-matrix" id="simulation-grid" aria-label="Simulation object and payload-mass matrix"><p class="loading-state">Loading current-policy videos…</p></div></div></section>
+    <section class="section simulation-section" id="simulation" aria-labelledby="simulation-title"><div class="page-width"><div class="section-heading"><div><p class="eyebrow">Simulation</p><h2 id="simulation-title">Simulation experiments</h2></div></div><div class="sim-comparison" aria-label="Simulation comparison between WaiterMan and baseline">
+        <figure class="sim-comparison-card">
+          <video controls playsinline preload="metadata" poster="media/sim2sim/ours.jpg" src="media/sim2sim/ours.mp4" aria-label="WaiterMan simulation comparison"></video>
+          <figcaption><strong>Ours</strong></figcaption>
+        </figure>
+        <figure class="sim-comparison-card">
+          <video controls playsinline preload="metadata" poster="media/sim2sim/Steadtray_baseline.jpg" src="media/sim2sim/Steadtray_baseline.mp4" aria-label="SteadTray baseline simulation comparison"></video>
+          <figcaption><strong>Baseline</strong></figcaption>
+        </figure>
+      </div>
+      <div class="sim-matrix" id="simulation-grid" aria-label="Simulation object and payload-mass matrix"><p class="loading-state">Loading current-policy videos…</p></div></div></section>
 
     <section class="section robustness-section" id="robustness" aria-labelledby="robustness-title"><div class="page-width"><div class="section-heading"><div><p class="eyebrow">Robustness</p><h2 id="robustness-title">Disturbance recovery</h2></div></div><div id="robustness-grid" aria-label="Real-world and simulation robustness videos"><p class="loading-state">Loading robustness tests…</p></div></div></section>
 

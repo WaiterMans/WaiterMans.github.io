@@ -847,3 +847,42 @@ body {
   .affiliation-logo-hkust { width: 220px; }
   .affiliation-logo-hcl { width: 106px; }
 }
+
+
+.sim-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0 0 34px;
+}
+
+.sim-comparison-card {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--paper-line-strong);
+  border-radius: 10px;
+  background: #101b20;
+  box-shadow: none;
+}
+
+.sim-comparison-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #101b20;
+}
+
+.sim-comparison-card figcaption {
+  display: block;
+  padding: 12px 16px;
+  color: var(--paper-ink);
+  background: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+
+@media (max-width: 720px) {
+  .sim-comparison { grid-template-columns: 1fr; gap: 14px; }
+}
