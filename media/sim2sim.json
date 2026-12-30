@@ -266,15 +266,15 @@
     {
       "id": "torso-push",
       "label": "Torso lateral push",
-      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 7.0 s. Command speed is 0.35 m/s.",
+      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
       "video": "media/sim2sim/robustness-torso-push.mp4",
       "poster": "media/sim2sim/robustness-torso-push.jpg",
-      "video_sha256": "082e9ee34acd23e64fc9dfd159c37ac8b0b7c497b7a02b697c2427b413819a1d",
-      "poster_sha256": "d3f9cd91e6bef032cd8908d2529bdca2c89f3db9ce87835eea838391ea0c8353",
+      "video_sha256": "36c472d9795548fcf6605a1a9adc07f6c4410c3884c3177687a277c83304d2fe",
+      "poster_sha256": "a3aa2ebc33fb155d5c9c219fd5d1f8afc647d4a890a88f268f0c452e2af6c30d",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-torso-push-metrics.csv",
-      "metrics_sha256": "fc3c892399c3097e82ede563bc3216a9f813d0f300f3d6674fcc2b4ba3dc918f",
+      "metrics_sha256": "161a4beba8a9bc3639a3f6f7bfc4d82f1fe18ac61244b159fe6ffaf1e6a07f90",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -287,26 +287,26 @@
         "tray_tilt_delta_deg"
       ],
       "route": "flat ground",
-      "command_speed_mps": 0.35,
+      "command_speed_mps": 0.0,
       "push_time_s": 7.0,
       "push_frame": "body",
       "push_velocity_body_mps": [
         0.0,
-        -0.7
+        -0.75
       ]
     },
     {
       "id": "tray-edge-push",
       "label": "Tray-edge lateral push",
-      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 7.0 s. Command speed is 0.35 m/s.",
+      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
       "video": "media/sim2sim/robustness-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-tray-edge-push.jpg",
-      "video_sha256": "2bd89f90b1c2b475962a135c5dc7ec0bd3a9c9cf9525dd55fbaf41875cf49388",
-      "poster_sha256": "0e96c96954084ddfd5e263ff2ba57b374141d6774eb476b79f3fbef92922528e",
+      "video_sha256": "e7c05cb55f5f4a9624593938e59494afbe6b50347af6322f6325b6a739f3ee78",
+      "poster_sha256": "ca092e344af8c99c30f764d87e5fb266efea824d98b61c34bda36f817296efeb",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-tray-edge-push-metrics.csv",
-      "metrics_sha256": "ee1be81760939539983db5aea54de7485925a85272e213f028ef4466427a9b9d",
+      "metrics_sha256": "66d517a0fd2abadbe9674edfb51eeec29a69406c949de0b8f5d6b27b4c18dd03",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -319,18 +319,18 @@
         "tray_tilt_delta_deg"
       ],
       "route": "flat ground",
-      "command_speed_mps": 0.35,
+      "command_speed_mps": 0.0,
       "push_time_s": 7.0,
       "push_frame": "body",
       "push_velocity_body_mps": [
         0.0,
-        1.3
+        4.0
       ]
     }
   ],
   "robustness_plot": {
     "image": "media/sim2sim/robustness-curves.png",
-    "image_sha256": "cb5797ca4b4b218e6febaf63e7ad58caf4da5f77032a25557984b4b4406b613d",
-    "description": "Measured response curves from paired 14 s flat-ground Stage 3 MuJoCo rollouts with a 0.60 kg box and 0.35 m/s command. Tilt curves are shown relative to the pre-push median, with raw samples and a moving mean."
+    "image_sha256": "f666ba749202c4ddbc7aa38f7539e52fa1211c8eaf8ecb9015c9a0deab17beaf",
+    "description": "Measured response curves from paired 14 s flat-ground Stage 3 MuJoCo rollouts with a 0.60 kg box and a 0 m/s standing command. Tilt curves are shown relative to the pre-push median, with raw samples and a moving mean."
   }
 }
