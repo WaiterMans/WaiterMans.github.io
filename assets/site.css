@@ -448,8 +448,8 @@ td:first-child { color: var(--paper-ink); }
 }
 
 .paper-nav a {
-  font-size: 13px;
-  letter-spacing: .1em;
+  font-size: 14px;
+  letter-spacing: .08em;
 }
 
 .overview-heading h2 {
@@ -534,7 +534,7 @@ td:first-child { color: var(--paper-ink); }
   max-width: 980px;
   margin: 24px auto 0;
   color: var(--paper-ink);
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 600;
   line-height: 1.7;
 }
@@ -542,11 +542,11 @@ td:first-child { color: var(--paper-ink); }
 .overview-affiliations {
   margin: 8px auto 0;
   color: var(--paper-muted);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.7;
 }
 
-.overview-affiliations span { font-size: 13px; }
+.overview-affiliations span { font-size: 14px; }
 
 .overview-resources {
   display: flex;
@@ -561,7 +561,7 @@ td:first-child { color: var(--paper-ink); }
   align-items: center;
   gap: 8px;
   color: var(--paper-ink);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
 }
 
@@ -570,17 +570,17 @@ td:first-child { color: var(--paper-ink); }
 .deployment-icon { display: inline-grid; place-items: center; width: 22px; height: 22px; color: var(--paper-accent); font-size: 22px; line-height: 1; }
 
 .matrix-corner, .sim-matrix-corner {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
 }
 
 .matrix-header, .sim-matrix-header {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 800;
 }
 
 .matrix-row-label, .sim-matrix-row-label {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 800;
 }
 
@@ -737,8 +737,8 @@ body {
 
 .robustness-section #robustness-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 28px;
   margin: 0;
 }
 
@@ -773,7 +773,9 @@ body {
 .robustness-section #robustness-grid .video-card-caption h4 {
   margin: 0;
   color: var(--paper-ink);
-  font-size: 16px;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.25;
 }
 
 .robustness-section #robustness-grid .video-card-caption p {
@@ -820,8 +822,9 @@ body {
 }
 
 .robustness-figure {
-  max-width: 1260px;
-  margin: 46px auto 0;
+  width: 100%;
+  max-width: var(--paper-content);
+  margin: 38px auto 0;
   padding: 0;
   border: 1px solid var(--paper-line-strong);
   border-radius: 10px;
@@ -838,8 +841,36 @@ body {
 .robustness-figure figcaption {
   padding: 12px 16px 14px;
   color: var(--paper-muted);
-  font-size: 14px;
+  font-size: 15px;
   text-align: center;
+}
+
+/* Keep the final page readable at normal desktop zoom. */
+.section-heading .eyebrow,
+.abstract-copy .eyebrow,
+.citation-section .eyebrow {
+  font-size: 15px;
+}
+
+.abstract-copy p:last-child {
+  font-size: 17px;
+}
+
+table {
+  font-size: 13px;
+}
+
+th {
+  font-size: 11px;
+}
+
+td {
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+
+.bibtex pre {
+  font-size: 13px;
 }
 
 /* Affiliation marks sit beneath the author line without adding a white logo panel. */
