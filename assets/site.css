@@ -650,7 +650,7 @@ td:first-child { color: var(--paper-ink); }
 }
 
 .simulation-section .page-width {
-  width: min(1600px, calc(100% - 24px));
+  width: min(1740px, calc(100% - 20px));
 }
 
 .simulation-section .sim-matrix {
