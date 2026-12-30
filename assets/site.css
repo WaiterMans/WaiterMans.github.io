@@ -813,3 +813,32 @@ body {
   padding: 0 4px;
   background: transparent;
 }
+
+/* Affiliation marks sit beneath the author line without adding a white logo panel. */
+.affiliation-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px 42px;
+  margin: 28px auto 4px;
+  min-height: 62px;
+}
+
+.affiliation-logo {
+  display: block;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.affiliation-logo-ai2 { width: 184px; }
+.affiliation-logo-hkust { width: 266px; }
+.affiliation-logo-hcl { width: 126px; }
+
+@media (max-width: 720px) {
+  .affiliation-logos { gap: 22px 26px; margin-top: 24px; }
+  .affiliation-logo-ai2 { width: 150px; }
+  .affiliation-logo-hkust { width: 220px; }
+  .affiliation-logo-hcl { width: 106px; }
+}
