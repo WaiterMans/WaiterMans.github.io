@@ -274,7 +274,7 @@
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-torso-push-metrics.csv",
-      "metrics_sha256": "161a4beba8a9bc3639a3f6f7bfc4d82f1fe18ac61244b159fe6ffaf1e6a07f90",
+      "metrics_sha256": "5d15afeb22fce863f12dccfeec861ec505d07673d2943c63f79d7c83c03ed0cc",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -306,7 +306,7 @@
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-tray-edge-push-metrics.csv",
-      "metrics_sha256": "66d517a0fd2abadbe9674edfb51eeec29a69406c949de0b8f5d6b27b4c18dd03",
+      "metrics_sha256": "52b4303eb93ea9e564e51fc84482e78d75994c45caf0978446280434981455de",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
