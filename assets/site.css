@@ -820,8 +820,10 @@ body {
 }
 
 .robustness-row[data-group="real"] .robustness-row-grid {
-  grid-template-columns: minmax(0, 760px);
-  justify-content: center;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 900px;
+  margin-right: auto;
+  margin-left: auto;
 }
 
 @media (max-width: 980px) {
@@ -874,13 +876,17 @@ body {
 
 .robustness-figure {
   width: 100%;
-  max-width: var(--paper-content);
+  max-width: none;
   margin: 38px auto 0;
   padding: 0;
-  border: 1px solid var(--paper-line-strong);
-  border-radius: 10px;
-  overflow: hidden;
-  background: #fff;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent;
+}
+
+.robustness-row .robustness-figure {
+  margin: 28px 0 0;
 }
 
 .robustness-figure img {

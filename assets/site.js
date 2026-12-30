@@ -79,6 +79,17 @@
     return card;
   }
 
+  function makeRobustnessFigure(imagePath, alt) {
+    const figure = document.createElement("figure");
+    figure.className = "robustness-figure";
+    const image = document.createElement("img");
+    image.src = cacheBust(imagePath);
+    image.alt = alt;
+    image.loading = "lazy";
+    figure.append(image);
+    return figure;
+  }
+
   function renderRealMatrix(manifest) {
     const target = $("real-matrix");
     if (!target) return;
@@ -194,6 +205,18 @@
       grid.className = "robustness-row-grid";
       grid.append(...group.entries.map(({ entry }) => makeVideoCard(entry, "robustness")));
       row.append(heading, grid);
+      if (group.id === "standing") {
+        row.append(makeRobustnessFigure(
+          "media/sim2sim/robustness-curves.png",
+          "Standing disturbance response curves"
+        ));
+      }
+      if (group.id === "walking") {
+        row.append(makeRobustnessFigure(
+          "media/sim2sim/robustness-walk03-curves.png",
+          "Walking disturbance response curves"
+        ));
+      }
       return row;
     }));
   }

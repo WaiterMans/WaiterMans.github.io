@@ -266,15 +266,15 @@
     {
       "id": "torso-push",
       "label": "Standing · Torso push",
-      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
+      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 4.0 s. The robot stands before the disturbance.",
       "video": "media/sim2sim/robustness-torso-push.mp4",
       "poster": "media/sim2sim/robustness-torso-push.jpg",
-      "video_sha256": "6ab1e45337c8b131790b750222fd1a92faa24bb03996a325ad0555783a98ab79",
-      "poster_sha256": "d8214e36cb6422b22d2d6d48bb2c3c7d9fa50e9c28aa757d220575028e63cd0e",
+      "video_sha256": "683375e373f5db600069d5772c914a694ef5cf7394f4e7d2b19426dfe9baadb7",
+      "poster_sha256": "4c6059f3b0a6984dfdb2bcb82d3b4c21098fa885244aca094576ae9720b9e279",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-torso-push-metrics.csv",
-      "metrics_sha256": "c10b824e543f6e71aa9dcd9797a1adf3dc3fe2bf36a21276a563c1ee738810f7",
+      "metrics_sha256": "36714a939870364ccba24050814dec7abb9df43d523f7aad33fadfdca215b2b5",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -290,25 +290,26 @@
       ],
       "route": "flat ground",
       "command_speed_mps": 0.0,
-      "push_time_s": 7.0,
+      "push_time_s": 4.0,
       "push_frame": "body",
       "push_velocity_body_mps": [
         0.0,
-        -0.75
-      ]
+        -0.65
+      ],
+      "duration_s": 8.03
     },
     {
       "id": "tray-edge-push",
       "label": "Standing · Tray-edge push",
-      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 7.0 s. The robot stands at 0 m/s before the disturbance.",
+      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 4.0 s. The robot stands before the disturbance.",
       "video": "media/sim2sim/robustness-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-tray-edge-push.jpg",
-      "video_sha256": "40ad18b8aebca8475530c14132b13b96a3b5d815445086b2e00e43bc3266ceba",
-      "poster_sha256": "a71c993ddc748a2bc45cdf4936e0d8815b0570f7ad5433cf425c8414646bd9d9",
+      "video_sha256": "e6a628afa5e3f310dcf67093b6d65b1f00d7fcb9f67ec45e7c79f36e753351f9",
+      "poster_sha256": "3ba064bf94795651644bd350b8df0a2416001c2e727c642d121d58adb95906a6",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-tray-edge-push-metrics.csv",
-      "metrics_sha256": "301f9810470d34c065ebda2920a71bcaf944949c1c2b289bb5abb409be8d94d0",
+      "metrics_sha256": "dfc9762d2918812bdadaeec1292821e00ec8a92bdfe98588ea28eed1d71f60c7",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -324,17 +325,18 @@
       ],
       "route": "flat ground",
       "command_speed_mps": 0.0,
-      "push_time_s": 7.0,
+      "push_time_s": 4.0,
       "push_frame": "body",
       "push_velocity_body_mps": [
         0.0,
         4.8
-      ]
+      ],
+      "duration_s": 8.03
     },
     {
       "id": "walk03-torso-push",
       "label": "Walking · Torso push",
-      "description": "Measured flat-ground Stage 3 simulation walking at a fixed 0.30 m/s forward speed. Yaw rate is computed from the target point, with a body-frame lateral torso push at t = 7.0 s.",
+      "description": "Measured flat-ground Stage 3 simulation with fixed forward walking and target-point yaw guidance. A body-frame lateral torso push is applied at t = 4.0 s.",
       "video": "media/sim2sim/robustness-walk03-torso-push.mp4",
       "poster": "media/sim2sim/robustness-walk03-torso-push.jpg",
       "mass_kg": 0.6,
@@ -355,21 +357,22 @@
       ],
       "route": "flat ground",
       "command_speed_mps": 0.3,
-      "push_time_s": 7.0,
+      "push_time_s": 4.0,
       "push_frame": "body",
       "push_velocity_body_mps": [
         0.0,
         -0.65
       ],
-      "video_sha256": "ff2284c7a5366cab76fe3bd293972efd3a8dfaefb8b597b8fba19ba2e7475bf9",
-      "poster_sha256": "f528b865b0b6f78452ea07957d97fcd389c8142e92a1a1c4a61c53390767ac40",
-      "metrics_sha256": "f02bdcbcdeaee168f0e253be27aaeb090e1bc72851b1237e20c6efd2dcc10684",
-      "command_navigation": "target-point yaw guidance with fixed forward speed"
+      "video_sha256": "612cced4e3f88dbbd24c84be2b14147634b1363abdd2b4e6e4897a689295181a",
+      "poster_sha256": "ac29d4b40b7bfe58071d27af0debfe1bef81de541be4aa9abe524d4aeb70ade2",
+      "metrics_sha256": "43463becf4756fad74f4701e777c6f982fddf8925c59d4be0f43330ae1535d4f",
+      "command_navigation": "target-point yaw guidance with fixed forward speed",
+      "duration_s": 8.03
     },
     {
       "id": "walk03-tray-edge-push",
       "label": "Walking · Tray-edge push",
-      "description": "Measured flat-ground Stage 3 simulation walking at a fixed 0.30 m/s forward speed. Yaw rate is computed from the target point, with a body-frame lateral tray-edge push at t = 7.0 s.",
+      "description": "Measured flat-ground Stage 3 simulation with fixed forward walking and target-point yaw guidance. A body-frame lateral tray-edge push is applied at t = 4.0 s.",
       "video": "media/sim2sim/robustness-walk03-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-walk03-tray-edge-push.jpg",
       "mass_kg": 0.6,
@@ -390,26 +393,27 @@
       ],
       "route": "flat ground",
       "command_speed_mps": 0.3,
-      "push_time_s": 7.0,
+      "push_time_s": 4.0,
       "push_frame": "body",
       "push_velocity_body_mps": [
         0.0,
         3.5
       ],
-      "video_sha256": "a2e20f2f992170c39916c158256b40b0723b078156e3f721b8909888ae414a0b",
-      "poster_sha256": "2e8dd852c568c9e2799ec8f8c091c3797543bd91085cdff612d52321e3a1667c",
-      "metrics_sha256": "7e74644efbafadce5095c368bcba4fdb6203794bb2d548b329491290c85d0eef",
-      "command_navigation": "target-point yaw guidance with fixed forward speed"
+      "video_sha256": "d633a6ed853746633ca6ef154be7e7faaa945ee385d980883076e00dc2a9a638",
+      "poster_sha256": "5fe612506197dde6b5ff61444202dacca8681f49044a2b563f2a012809573be3",
+      "metrics_sha256": "3079bc3d9aefe643a0e1a9caf0486cb77a7ac16b738acf0624450cf535c98f03",
+      "command_navigation": "target-point yaw guidance with fixed forward speed",
+      "duration_s": 8.03
     }
   ],
   "robustness_plot": {
     "image": "media/sim2sim/robustness-curves.png",
-    "image_sha256": "7207a3fa0ac8b8b2c043a6470a8400f10824d12a265ee044762014df976809e4",
-    "description": "Measured response curves from a 14 s flat-ground Stage 3 MuJoCo rollout with a 0 m/s standing command. The chart reports object tilt change, tray displacement in the torso frame, and speed tracking error."
+    "image_sha256": "7d19a683da06b5b890c7f839b46ea38da866d8e62338463cf2e6a91619188ee5",
+    "description": "Measured response curves from an 8 s flat-ground Stage 3 MuJoCo rollout with a standing command. The disturbance is applied at t = 4 s."
   },
   "robustness_walking_plot": {
     "image": "media/sim2sim/robustness-walk03-curves.png",
-    "image_sha256": "49da95e911264c2ae7f719c23425bbe0671f65e05669f49022eeea3915b54064",
-    "description": "Measured response curves from a 14 s flat-ground Stage 3 MuJoCo rollout with a fixed 0.30 m/s forward command and target-point yaw guidance. Tray displacement is measured in the torso frame."
+    "image_sha256": "5e81ac0974d61d827570441b3d1e44d01379b1e003095ec462f73e5a533ebe29",
+    "description": "Measured response curves from an 8 s flat-ground Stage 3 MuJoCo rollout with fixed forward walking and target-point yaw guidance. The disturbance is applied at t = 4 s."
   }
 }
