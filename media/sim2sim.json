@@ -266,24 +266,57 @@
     {
       "id": "torso-push",
       "label": "Torso push",
-      "description": "Current-policy simulation with a horizontal torso disturbance.",
+      "description": "Measured flat-ground Stage 3 simulation with a horizontal torso disturbance at t = 7.0 s. Command speed is 0.35 m/s.",
       "video": "media/sim2sim/robustness-torso-push.mp4",
       "poster": "media/sim2sim/robustness-torso-push.jpg",
-      "video_sha256": "9d7f2c8d08696a89b0a513d12a8617c7d6dcbea3b07957c731642478283439e6",
-      "poster_sha256": "b42cf69521a258f0ed4ebc8330530f1dc61bc53eedef4d02b27c7463060187ec",
+      "video_sha256": "285938d0a0c4c86d772018fc5f340afefb4f7f51561be5f94537d832d0c65159",
+      "poster_sha256": "5a660571e6c90d880e1b68a44312b5d731366540748d6dd52e95d8c4b9b7f059",
       "mass_kg": 0.6,
-      "status": "recorded"
+      "status": "recorded",
+      "metrics": "media/sim2sim/robustness-torso-push-metrics.csv",
+      "metrics_sha256": "b2f06c9af003bb8878473c324b031ce1c153f680dd0679cd4e456a4f3aaedbd7",
+      "metrics_columns": [
+        "time_s",
+        "time_from_push_s",
+        "object_tilt_deg",
+        "tray_tilt_deg",
+        "command_tracking_error_mps",
+        "command_speed_mps",
+        "robot_speed_mps"
+      ],
+      "route": "flat ground",
+      "command_speed_mps": 0.35,
+      "push_time_s": 7.0
     },
     {
       "id": "tray-edge-push",
       "label": "Tray-edge push",
-      "description": "Current-policy simulation with a horizontal push at the tray edge.",
+      "description": "Measured flat-ground Stage 3 simulation with a horizontal tray-edge disturbance at t = 7.0 s. Command speed is 0.35 m/s.",
       "video": "media/sim2sim/robustness-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-tray-edge-push.jpg",
-      "video_sha256": "b79abfcb6fff389d7ab33f72397620b6da7155440879d89cd0f018ccc695dc50",
-      "poster_sha256": "e4be32fbc021f45b53345cd87608c2efd43c9cb70d172caeb164e4a454f42720",
+      "video_sha256": "eba626b70cc8bc4d78afc556b651ffd9959e3341512d8c16fa94ff49471c2ac2",
+      "poster_sha256": "ead2fcd05ecd0f55ee8dc96c0fae6ca68f6f15cabb335ff860a4306f1626e389",
       "mass_kg": 0.6,
-      "status": "recorded"
+      "status": "recorded",
+      "metrics": "media/sim2sim/robustness-tray-edge-push-metrics.csv",
+      "metrics_sha256": "b82ba52f90fd5033e22a82e272853e4bde1dcb8ddd44a3cec1d7f02bc1261dfd",
+      "metrics_columns": [
+        "time_s",
+        "time_from_push_s",
+        "object_tilt_deg",
+        "tray_tilt_deg",
+        "command_tracking_error_mps",
+        "command_speed_mps",
+        "robot_speed_mps"
+      ],
+      "route": "flat ground",
+      "command_speed_mps": 0.35,
+      "push_time_s": 7.0
     }
-  ]
+  ],
+  "robustness_plot": {
+    "image": "media/sim2sim/robustness-curves.png",
+    "image_sha256": "40ad4802ee270198338451a22d5fc3f15a816c5950d91a7b161efdb06a565697",
+    "description": "Measured response curves from paired 14 s flat-ground Stage 3 MuJoCo rollouts with a 0.60 kg box and 0.35 m/s command. The push is applied at t = 7.0 s."
+  }
 }

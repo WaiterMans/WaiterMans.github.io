@@ -819,6 +819,29 @@ body {
   background: transparent;
 }
 
+.robustness-figure {
+  max-width: 1260px;
+  margin: 46px auto 0;
+  padding: 0;
+  border: 1px solid var(--paper-line-strong);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.robustness-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.robustness-figure figcaption {
+  padding: 12px 16px 14px;
+  color: var(--paper-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
 /* Affiliation marks sit beneath the author line without adding a white logo panel. */
 .affiliation-logos {
   display: flex;
