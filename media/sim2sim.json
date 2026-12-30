@@ -333,7 +333,7 @@
     },
     {
       "id": "walk03-torso-push",
-      "label": "0.3 m/s walk · Torso push",
+      "label": "Walking · Torso push",
       "description": "Measured flat-ground Stage 3 simulation walking at a fixed 0.30 m/s forward speed. Yaw rate is computed from the target point, with a body-frame lateral torso push at t = 7.0 s.",
       "video": "media/sim2sim/robustness-walk03-torso-push.mp4",
       "poster": "media/sim2sim/robustness-walk03-torso-push.jpg",
@@ -368,7 +368,7 @@
     },
     {
       "id": "walk03-tray-edge-push",
-      "label": "0.3 m/s walk · Tray-edge push",
+      "label": "Walking · Tray-edge push",
       "description": "Measured flat-ground Stage 3 simulation walking at a fixed 0.30 m/s forward speed. Yaw rate is computed from the target point, with a body-frame lateral tray-edge push at t = 7.0 s.",
       "video": "media/sim2sim/robustness-walk03-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-walk03-tray-edge-push.jpg",

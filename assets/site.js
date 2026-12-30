@@ -162,11 +162,40 @@
       const key = `${source || "manifest"}:${entry.id || entry.video || entry.label || "robustness"}`;
       robustnessEntries.set(key, { entry, source });
     });
-    const ordered = [...robustnessEntries.values()].sort((a, b) => {
-      const rank = sourceName => sourceName === "2real" ? 0 : sourceName === "2sim" ? 1 : 2;
-      return rank(a.source) - rank(b.source);
-    });
-    target.replaceChildren(...ordered.map(({ entry }) => makeVideoCard(entry, "robustness")));
+    const groups = [
+      {
+        id: "real",
+        title: "Real robustness",
+        entries: [...robustnessEntries.values()].filter(({ source }) => source === "2real")
+      },
+      {
+        id: "standing",
+        title: "Standing robustness",
+        entries: [...robustnessEntries.values()].filter(({ source, entry }) => (
+          source === "2sim" && !String(entry.id || "").startsWith("walk03-")
+        ))
+      },
+      {
+        id: "walking",
+        title: "Walking robustness",
+        entries: [...robustnessEntries.values()].filter(({ source, entry }) => (
+          source === "2sim" && String(entry.id || "").startsWith("walk03-")
+        ))
+      }
+    ];
+    target.replaceChildren(...groups.filter(group => group.entries.length).map(group => {
+      const row = document.createElement("section");
+      row.className = "robustness-row";
+      row.dataset.group = group.id;
+      const heading = document.createElement("h3");
+      heading.className = "robustness-row-heading";
+      heading.textContent = group.title;
+      const grid = document.createElement("div");
+      grid.className = "robustness-row-grid";
+      grid.append(...group.entries.map(({ entry }) => makeVideoCard(entry, "robustness")));
+      row.append(heading, grid);
+      return row;
+    }));
   }
 
   function renderSimulation(manifest) {
