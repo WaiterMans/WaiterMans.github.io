@@ -408,12 +408,12 @@
   ],
   "robustness_plot": {
     "image": "media/sim2sim/robustness-curves.png",
-    "image_sha256": "7d19a683da06b5b890c7f839b46ea38da866d8e62338463cf2e6a91619188ee5",
+    "image_sha256": "8e85d2ba152bc49fd0b9bf51bad04c23e7c78943ee08b1d61153f79096b49862",
     "description": "Measured response curves from an 8 s flat-ground Stage 3 MuJoCo rollout with a standing command. The disturbance is applied at t = 4 s."
   },
   "robustness_walking_plot": {
     "image": "media/sim2sim/robustness-walk03-curves.png",
-    "image_sha256": "5e81ac0974d61d827570441b3d1e44d01379b1e003095ec462f73e5a533ebe29",
+    "image_sha256": "a5a02d5db366e964475e31435a338701886450fc4d2bd1204c118ce974f02dfe",
     "description": "Measured response curves from an 8 s flat-ground Stage 3 MuJoCo rollout with fixed forward walking and target-point yaw guidance. The disturbance is applied at t = 4 s."
   }
 }
