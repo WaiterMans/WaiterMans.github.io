@@ -265,16 +265,16 @@
   "robustness": [
     {
       "id": "torso-push",
-      "label": "Torso push",
-      "description": "Measured flat-ground Stage 3 simulation with a horizontal torso disturbance at t = 7.0 s. Command speed is 0.35 m/s.",
+      "label": "Torso lateral push",
+      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the torso at t = 7.0 s. Command speed is 0.35 m/s.",
       "video": "media/sim2sim/robustness-torso-push.mp4",
       "poster": "media/sim2sim/robustness-torso-push.jpg",
-      "video_sha256": "285938d0a0c4c86d772018fc5f340afefb4f7f51561be5f94537d832d0c65159",
-      "poster_sha256": "5a660571e6c90d880e1b68a44312b5d731366540748d6dd52e95d8c4b9b7f059",
+      "video_sha256": "9fe3a94f5bd61170a7f75db49267bf6600698fda2eb184d25185c534fd5d34ba",
+      "poster_sha256": "932d50ac839368efc6bb302b1f4439c8a910497e7a70cf0be7c1848c4b6ffbcd",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-torso-push-metrics.csv",
-      "metrics_sha256": "b2f06c9af003bb8878473c324b031ce1c153f680dd0679cd4e456a4f3aaedbd7",
+      "metrics_sha256": "fc3c892399c3097e82ede563bc3216a9f813d0f300f3d6674fcc2b4ba3dc918f",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -282,24 +282,31 @@
         "tray_tilt_deg",
         "command_tracking_error_mps",
         "command_speed_mps",
-        "robot_speed_mps"
+        "robot_speed_mps",
+        "object_tilt_delta_deg",
+        "tray_tilt_delta_deg"
       ],
       "route": "flat ground",
       "command_speed_mps": 0.35,
-      "push_time_s": 7.0
+      "push_time_s": 7.0,
+      "push_frame": "body",
+      "push_velocity_body_mps": [
+        0.0,
+        -0.7
+      ]
     },
     {
       "id": "tray-edge-push",
-      "label": "Tray-edge push",
-      "description": "Measured flat-ground Stage 3 simulation with a horizontal tray-edge disturbance at t = 7.0 s. Command speed is 0.35 m/s.",
+      "label": "Tray-edge lateral push",
+      "description": "Measured flat-ground Stage 3 simulation with a body-frame lateral push at the tray edge at t = 7.0 s. Command speed is 0.35 m/s.",
       "video": "media/sim2sim/robustness-tray-edge-push.mp4",
       "poster": "media/sim2sim/robustness-tray-edge-push.jpg",
-      "video_sha256": "eba626b70cc8bc4d78afc556b651ffd9959e3341512d8c16fa94ff49471c2ac2",
-      "poster_sha256": "ead2fcd05ecd0f55ee8dc96c0fae6ca68f6f15cabb335ff860a4306f1626e389",
+      "video_sha256": "a44cb79c55b12abcec0a002f31a4e68351ac14409dea5db55874c8d1b2c4ad19",
+      "poster_sha256": "83def4e6f1346f9897fb4fbf5764a1332780672207a4498e6b194f431c9d422e",
       "mass_kg": 0.6,
       "status": "recorded",
       "metrics": "media/sim2sim/robustness-tray-edge-push-metrics.csv",
-      "metrics_sha256": "b82ba52f90fd5033e22a82e272853e4bde1dcb8ddd44a3cec1d7f02bc1261dfd",
+      "metrics_sha256": "ee1be81760939539983db5aea54de7485925a85272e213f028ef4466427a9b9d",
       "metrics_columns": [
         "time_s",
         "time_from_push_s",
@@ -307,16 +314,23 @@
         "tray_tilt_deg",
         "command_tracking_error_mps",
         "command_speed_mps",
-        "robot_speed_mps"
+        "robot_speed_mps",
+        "object_tilt_delta_deg",
+        "tray_tilt_delta_deg"
       ],
       "route": "flat ground",
       "command_speed_mps": 0.35,
-      "push_time_s": 7.0
+      "push_time_s": 7.0,
+      "push_frame": "body",
+      "push_velocity_body_mps": [
+        0.0,
+        1.3
+      ]
     }
   ],
   "robustness_plot": {
     "image": "media/sim2sim/robustness-curves.png",
-    "image_sha256": "40ad4802ee270198338451a22d5fc3f15a816c5950d91a7b161efdb06a565697",
-    "description": "Measured response curves from paired 14 s flat-ground Stage 3 MuJoCo rollouts with a 0.60 kg box and 0.35 m/s command. The push is applied at t = 7.0 s."
+    "image_sha256": "cb5797ca4b4b218e6febaf63e7ad58caf4da5f77032a25557984b4b4406b613d",
+    "description": "Measured response curves from paired 14 s flat-ground Stage 3 MuJoCo rollouts with a 0.60 kg box and 0.35 m/s command. Tilt curves are shown relative to the pre-push median, with raw samples and a moving mean."
   }
 }
