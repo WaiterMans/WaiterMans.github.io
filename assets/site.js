@@ -99,11 +99,11 @@
     const target = $("real-matrix");
     if (!target) return;
     const rows = [
-      ["snacks", "Snacks"],
+      ["snacks", "Snack pack"],
       ["box", "Box"],
       ["bottle", "Bottle"],
-      ["snacks-box", "Box + snacks"],
-      ["box-bottle", "Bottle + box"]
+      ["snacks-box", "Snack pack + Box"],
+      ["box-bottle", "Bottle + Box"]
     ];
     const columns = [
       ["ascending", "Stairs up → slope down"],
@@ -127,10 +127,6 @@
       return [`${payload}-${route}`, entry];
     }));
     target.replaceChildren();
-    const corner = document.createElement("div");
-    corner.className = "matrix-corner";
-    corner.textContent = "Payload";
-    target.append(corner);
     columns.forEach(([, english]) => {
       const header = document.createElement("div");
       header.className = "matrix-header";
@@ -138,10 +134,6 @@
       target.append(header);
     });
     rows.forEach(([payload, english]) => {
-      const label = document.createElement("div");
-      label.className = "matrix-row-label";
-      label.textContent = english;
-      target.append(label);
       columns.forEach(([route, columnLabel]) => {
         const entry = byKey.get(`${payload}-${route}`);
         const cell = document.createElement("div");
@@ -157,7 +149,10 @@
           posterPath: entry.poster,
           label: `${english}, ${columnLabel}`
         });
-        cell.append(video);
+        const label = document.createElement("span");
+        label.className = "matrix-video-label";
+        label.textContent = english;
+        cell.append(video, label);
         registerVideo(video, cell);
         target.append(cell);
       });
