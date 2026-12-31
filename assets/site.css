@@ -15,12 +15,14 @@ button { font: inherit; }
 nav { display: flex; gap: 24px; margin-left: auto; color: #e5f1f4; font-size: 12px; }
 nav a:hover { color: #fff; }
 figcaption a:hover { color: var(--blue); }
-.nav-disabled { color: rgba(229,241,244,.62); }
+.nav-disabled { color: rgba(229,241,244,.62); cursor: default; pointer-events: none; }
 .nav-resource { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .resource-icon { width: 21px; height: 21px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .icon-code { color: currentColor; fill: currentColor; stroke: none; }
 .nav-code { padding: 8px 12px; border: 1px solid rgba(230,243,246,.55); border-radius: 4px; color: #f4f8f8; background: transparent; font-size: 12px; }
 .nav-code:hover { color: #fff; background: rgba(255,255,255,.1); }
+.nav-code.nav-disabled { color: rgba(229,241,244,.62); }
+.nav-code.nav-disabled:hover { color: rgba(229,241,244,.62); background: transparent; }
 .is-disabled { color: #89969d !important; cursor: default; }
 .hero-cover { position: relative; min-height: 100svh; display: flex; align-items: center; overflow: hidden; color: #fff; background: #0c1c27; }
 .hero-cover > video, .hero-cover-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
