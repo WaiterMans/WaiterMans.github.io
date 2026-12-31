@@ -1176,20 +1176,26 @@ td {
   table-layout: fixed;
 }
 
-.results-table--mass th:first-child,
-.results-table--mass td:first-child {
+.results-table--mass .mass-col {
   width: 17%;
 }
 
-.results-table--mass th:nth-child(2),
-.results-table--mass td:nth-child(2) {
+.results-table--mass .terrain-col {
   width: 17%;
+}
+
+.results-table--mass .metric-col {
+  width: 22%;
 }
 
 .results-table--mass th:nth-child(n + 3),
 .results-table--mass td:nth-child(n + 3) {
-  width: 22%;
-  text-align: center;
+  text-align: right;
+}
+
+.results-table--mass th,
+.results-table--mass td {
+  vertical-align: middle;
 }
 
 .results-table--robustness th:nth-child(3),
