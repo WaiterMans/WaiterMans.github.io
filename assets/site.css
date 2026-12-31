@@ -1054,8 +1054,8 @@ td {
 .matrix-video-label {
   position: absolute;
   z-index: 2;
+  top: 14px;
   left: 14px;
-  bottom: 14px;
   max-width: calc(100% - 28px);
   padding: 7px 10px;
   border-left: 3px solid var(--paper-accent);
