@@ -1193,6 +1193,15 @@ td {
   text-align: right;
 }
 
+.results-table--mass tbody td.metric-cell {
+  text-align: right;
+}
+
+.results-table--mass tbody td.terrain-cell,
+.results-table--mass tbody td.mass-cell {
+  text-align: left;
+}
+
 .results-table--mass th,
 .results-table--mass td {
   vertical-align: middle;
