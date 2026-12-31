@@ -165,8 +165,8 @@
     "label": "Real Robustness",
     "video": "media/real/robustness.mp4",
     "poster": "media/real/robustness.jpg",
-    "video_sha256": "61a1075c01f7a8bc2f37c5474d428e90cb628bfa2a70da8647848bbd4108fa85",
-    "poster_sha256": "b5ed4d5e86cd25fb83aae7f831229e7f8ae5ed9321caf5b174d0de0289e7a2e5",
+    "video_sha256": "8d1f1cf60803235728da7e908b93c16ab76d092b32b3bd02067fa09c1730b311",
+    "poster_sha256": "b21e4ee39255c3ac47e0ec3e98cfdf63b5232e2a080870e807c9964a0a5f3ba8",
     "duration_s": 8.0,
     "status": "published"
   }
