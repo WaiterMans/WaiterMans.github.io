@@ -1326,3 +1326,92 @@ td {
   line-height: 1.2;
   pointer-events: none;
 }
+
+/* Final visual alignment for experiment media and result tables. */
+.real-world-section .matrix-header {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.results-table {
+  font-size: 13px;
+}
+
+.results-table th,
+.results-table td {
+  padding: 11px 13px;
+}
+
+.paper-result-head {
+  align-items: flex-start;
+}
+
+.paper-result-head > div {
+  min-width: 0;
+}
+
+.paper-result-note {
+  max-width: 420px;
+  margin: 1px 0 0;
+  color: var(--paper-muted);
+  font-size: 11px;
+  line-height: 1.45;
+  text-align: right;
+}
+
+.robustness-section .page-width {
+  width: min(1240px, calc(100% - 48px));
+}
+
+.robustness-row .robustness-plot-grid {
+  width: 100%;
+  gap: 24px;
+}
+
+.experiment-table--robustness {
+  max-width: 1000px;
+}
+
+.robustness-section #robustness-grid .video-card-caption {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  left: 12px;
+  right: auto;
+  bottom: auto;
+  display: block;
+  min-height: 0;
+  margin: 0;
+  padding: 7px 10px;
+  border-left: 3px solid var(--paper-accent);
+  border-radius: 4px;
+  color: #fff;
+  background: rgba(15, 29, 37, .82);
+  pointer-events: none;
+}
+
+.robustness-section #robustness-grid .video-card-caption h4 {
+  margin: 0;
+  color: #fff !important;
+  font-size: 13px !important;
+  line-height: 1.2;
+}
+
+.robustness-section #robustness-grid .video-card-caption p {
+  margin: 3px 0 0;
+  color: #d6e2e5 !important;
+  font-size: 10px !important;
+  line-height: 1.25;
+}
+
+@media (max-width: 720px) {
+  .paper-result-note {
+    margin-top: 7px;
+    text-align: left;
+  }
+
+  .robustness-section .page-width {
+    width: calc(100% - 32px);
+  }
+}
