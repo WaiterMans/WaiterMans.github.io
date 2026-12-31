@@ -118,13 +118,14 @@
       "mass_kg": 0.6,
       "video": "media/sim2sim/cylinder-mass0p60kg.mp4",
       "poster": "media/sim2sim/cylinder-mass0p60kg.jpg",
-      "video_sha256": "47a717bd506bd34115fbc5ede530505d458862aced288c03d675f3bf379069c5",
-      "poster_sha256": "89acaf85bce0bc389b489cc68b386dbfaad90e6b55f442bdfe1f9eb488358cd0",
-      "source_file": "sim2sim/videos/stage3_cylinder_20261229_034322_463291_v0xcrsnw_object_bad_orientation_mass0p60kg.mp4",
-      "status": "object_bad_orientation",
+      "video_sha256": "9856116dc0109fce947d59cfdc76d4dd1af0b3582f422e4e93e84c0a4a365143",
+      "poster_sha256": "4a0e9b0c15ed8b6ab5980662c88fa87dee12f0c84e14f1529176c629d491bc4f",
+      "source_file": "sim2sim/videos/stage3_cylinder_20261231_110500_success_mass0p60kg.mp4",
+      "status": "success",
       "route": "continuous flat → stairs up/down → slope up/down → goal hold",
       "resolution": "1920x1080",
-      "fps": 30
+      "fps": 30,
+      "command_speed_mps": 0.25
     },
     {
       "id": "cylinder-0.80kg",

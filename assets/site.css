@@ -842,7 +842,7 @@ body {
 
 .robustness-row[data-group="real"] .robustness-row-grid {
   grid-template-columns: minmax(0, 1fr);
-  max-width: 900px;
+  max-width: 840px;
   margin-right: auto;
   margin-left: auto;
 }
