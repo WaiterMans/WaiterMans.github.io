@@ -59,6 +59,10 @@
     <section class="section page-width real-world-section" id="real-world" aria-labelledby="real-title">
       <div class="section-heading"><div><p class="eyebrow">Real-world</p><h2 id="real-title">Real-robot experiments</h2></div></div>
       <div class="real-matrix" id="real-matrix" aria-label="Real-world payload and route matrix"><p class="loading-state">Loading real-world matrix…</p></div>
+      <article class="paper-result-card experiment-table experiment-table--real">
+        <header class="paper-result-head"><span>Real-world transfer</span><h3>G1 payload trials</h3></header>
+        <figure class="paper-table-figure"><img src="assets/tables/paper-table-vii.png" alt="Real-world transport results by payload on the G1 humanoid"></figure>
+      </article>
     </section>
 
     <section class="section simulation-section" id="simulation" aria-labelledby="simulation-title"><div class="page-width"><div class="section-heading"><div><p class="eyebrow">Simulation</p><h2 id="simulation-title">Simulation experiments</h2></div></div><div class="sim-comparison" aria-label="Simulation comparison between WaiterMan and baseline">
@@ -71,40 +75,32 @@
           <figcaption><strong>SteadTray baseline</strong></figcaption>
         </figure>
       </div>
-      <div class="sim-matrix" id="simulation-grid" aria-label="Simulation object and payload-mass matrix"><p class="loading-state">Loading current-policy videos…</p></div></div></section>
+      <div class="sim-matrix" id="simulation-grid" aria-label="Simulation object and payload-mass matrix"><p class="loading-state">Loading current-policy videos…</p></div>
+      <article class="paper-result-card experiment-table experiment-table--simulation">
+        <header class="paper-result-head"><span>Payload mass</span><h3>Flat and uneven terrain</h3></header>
+        <figure class="paper-table-figure"><img src="assets/tables/paper-table-v.png" alt="Carry success across payload masses on flat and uneven terrain"></figure>
+      </article>
+    </div></section>
 
-    <section class="section robustness-section" id="robustness" aria-labelledby="robustness-title"><div class="page-width"><div class="section-heading"><div><p class="eyebrow">Robustness</p><h2 id="robustness-title">Disturbance recovery</h2></div></div><div id="robustness-grid" aria-label="Real-world and simulation robustness videos"><p class="loading-state">Loading robustness tests…</p></div></div></section>
+    <section class="section robustness-section" id="robustness" aria-labelledby="robustness-title"><div class="page-width"><div class="section-heading"><div><p class="eyebrow">Robustness</p><h2 id="robustness-title">Disturbance recovery</h2></div></div><div id="robustness-grid" aria-label="Real-world and simulation robustness videos"><p class="loading-state">Loading robustness tests…</p></div>
+      <article class="paper-result-card experiment-table experiment-table--robustness">
+        <header class="paper-result-head"><span>Robustness</span><h3>Disturbance response</h3></header>
+        <figure class="paper-table-figure"><img src="assets/tables/paper-table-vi.png" alt="Success rates under five disturbances"></figure>
+      </article>
+    </div></section>
 
     <section class="section results-section" id="results" aria-labelledby="results-title">
   <div class="page-width">
     <div class="section-heading">
       <div>
         <p class="eyebrow">Results</p>
-        <h2 id="results-title">Experimental results</h2>
+        <h2 id="results-title">At a glance</h2>
       </div>
     </div>
-
-    <div class="paper-figures" aria-label="Experimental tables from the WaiterMan paper">
-      <figure class="paper-table-figure paper-table-figure--setup">
-        <img src="assets/tables/paper-table-ii.png" alt="Simulation environment configuration table">
-      </figure>
-      <figure class="paper-table-figure">
-        <img src="assets/tables/paper-table-iii.png" alt="Transport and tracking comparison table">
-      </figure>
-      <figure class="paper-table-figure">
-        <img src="assets/tables/paper-table-iv.png" alt="Component ablation results table">
-      </figure>
-      <div class="paper-table-pair">
-        <figure class="paper-table-figure">
-          <img src="assets/tables/paper-table-v.png" alt="Carry success across payload masses table">
-        </figure>
-        <figure class="paper-table-figure">
-          <img src="assets/tables/paper-table-vi.png" alt="Disturbance robustness success rates table">
-        </figure>
-      </div>
-      <figure class="paper-table-figure">
-        <img src="assets/tables/paper-table-vii.png" alt="Real-world transport results table">
-      </figure>
+    <div class="result-metrics" aria-label="Headline results">
+      <div class="result-metric"><strong>88.2%</strong><span>payload retention</span><small>vs 37.9% with SteadyTray</small></div>
+      <div class="result-metric"><strong>98.6%</strong><span>goal success</span><small>across five terrain families</small></div>
+      <div class="result-metric"><strong>178 / 200</strong><span>real-world payloads retained</span><small>G1 hardware trials</small></div>
     </div>
   </div>
 </section>
