@@ -99,7 +99,6 @@ figcaption a { color: var(--blue); font-weight: 800; white-space: nowrap; }
 .error-state { color: var(--orange); }
 .matrix-video-cell.is-placeholder { display: grid; place-items: center; min-height: 248px; padding: 12px; color: var(--faint); background: #f5f7f8; font-size: 11px; text-align: center; }
 .simulation-section .loading-state { color: #a9bcc4; }
-.results-section { border-top: 1px solid var(--line); background: var(--warm); }
 .tables-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .table-card { overflow: hidden; border: 1px solid #d2d9dc; border-radius: 8px; background: #fff; }
 .table-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 17px 18px; border-bottom: 1px solid var(--line); }
@@ -406,8 +405,6 @@ main > section:not(.hero-cover) {
 .sim-matrix-header { justify-content: flex-end; min-height: 64px; padding: 8px 4px; color: var(--paper-ink); font-size: 12px; text-align: center; }
 .sim-matrix-row-label { justify-content: center; padding: 8px 4px; color: var(--paper-ink); font-size: 13px; text-align: center; }
 
-.results-section { background: var(--paper-bg) !important; }
-.results-section .section-heading .eyebrow { color: var(--paper-accent); }
 .tables-grid { gap: 18px; }
 .table-card { border: 1px solid var(--paper-line-strong); border-radius: 8px; box-shadow: none; }
 .table-card-head { padding: 17px 18px; }
@@ -1069,44 +1066,6 @@ td {
   pointer-events: none;
 }
 
-.result-metrics {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  margin: 0 0 26px;
-}
-
-.result-metric {
-  padding: 18px 20px 17px;
-  border: 1px solid var(--paper-line);
-  border-radius: 14px;
-  background: linear-gradient(145deg, #fff 0%, #f6f8f7 100%);
-}
-
-.result-metric strong {
-  display: block;
-  color: var(--paper-accent);
-  font-family: "Google Sans", sans-serif;
-  font-size: clamp(27px, 3vw, 38px);
-  font-weight: 800;
-  letter-spacing: -.055em;
-  line-height: 1;
-}
-
-.result-metric span {
-  display: block;
-  margin-top: 8px;
-  color: var(--paper-ink);
-  font-size: 14px;
-  font-weight: 800;
-}
-
-.result-metric small {
-  display: block;
-  margin-top: 3px;
-  color: var(--paper-muted);
-  font-size: 11px;
-}
 
 .paper-result-card {
   min-width: 0;
@@ -1190,7 +1149,7 @@ td {
 
 .results-table .ours-cell {
   color: var(--paper-ink);
-  background: #fff1e7 !important;
+  background: transparent !important;
   font-weight: 800;
 }
 
@@ -1210,7 +1169,27 @@ td {
 
 .results-table--mass th:last-child,
 .results-table--mass td:last-child {
-  border-left: 2px solid #f2d6c2;
+  border-left: 1px solid var(--paper-line);
+}
+
+.results-table--mass {
+  table-layout: fixed;
+}
+
+.results-table--mass th:first-child,
+.results-table--mass td:first-child {
+  width: 17%;
+}
+
+.results-table--mass th:nth-child(2),
+.results-table--mass td:nth-child(2) {
+  width: 17%;
+}
+
+.results-table--mass th:nth-child(n + 3),
+.results-table--mass td:nth-child(n + 3) {
+  width: 22%;
+  text-align: center;
 }
 
 .results-table--robustness th:nth-child(3),
@@ -1244,10 +1223,6 @@ td {
   .real-world-section .real-matrix {
     grid-template-columns: repeat(2, minmax(260px, 1fr));
     overflow-x: auto;
-  }
-
-  .result-metrics {
-    grid-template-columns: 1fr;
   }
 
   .paper-result-head {
