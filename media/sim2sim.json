@@ -411,12 +411,12 @@
     "images": [
       {
         "image": "media/sim2sim/robustness/robustness-torso-push-curves.png",
-        "image_sha256": "5ee2bebdd970bc3706637d542dae18f36524431ce116c0e3a1c847abfe76283c",
+        "image_sha256": "3febad650f09015dfc8701f6fa019deb1d23fe2728893054346d5b8a7f001021",
         "label": "Torso push"
       },
       {
         "image": "media/sim2sim/robustness/robustness-tray-edge-push-curves.png",
-        "image_sha256": "d102e9bd4f3b0bb4dcac1d634d567824904c878eca19836ae7787b4a225ffc6b",
+        "image_sha256": "6507a8d1c87be4f938163715b080f75854642cbd58285bf876ed0bd88357c1e4",
         "label": "Tray-edge push"
       }
     ],
@@ -426,12 +426,12 @@
     "images": [
       {
         "image": "media/sim2sim/robustness/robustness-walk03-torso-push-curves.png",
-        "image_sha256": "00c60deb41a659e22bfdbd69a907811f66b31d1886ea3bbfc99066e6621c2baa",
+        "image_sha256": "a2aff57f3fefdbbda86ef6cdd38454b9c73023a160ecea17b9d051f50ae5c1c8",
         "label": "Torso push"
       },
       {
         "image": "media/sim2sim/robustness/robustness-walk03-tray-edge-push-curves.png",
-        "image_sha256": "74d3935673cde8a613fea47e6b0462972d810e7f2f5a153d1cfe971e3f943e75",
+        "image_sha256": "51d3e9941e171881329809742ea486baac81f5c0efbe7ef3d33bad7fff43a0d4",
         "label": "Tray-edge push"
       }
     ],
