@@ -1214,7 +1214,7 @@ td {
 }
 
 .experiment-table--simulation {
-  max-width: 980px;
+  width: min(100%, 860px);
   margin-right: auto;
   margin-left: auto;
 }
