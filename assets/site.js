@@ -74,7 +74,8 @@
       text.append(heading);
     }
     caption.append(text);
-    card.append(frame, caption);
+    frame.append(caption);
+    card.append(frame);
     registerVideo(video, card);
     return card;
   }
