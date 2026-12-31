@@ -1343,15 +1343,6 @@ td {
   min-width: 0;
 }
 
-.paper-result-note {
-  max-width: 420px;
-  margin: 1px 0 0;
-  color: var(--paper-muted);
-  font-size: 11px;
-  line-height: 1.45;
-  text-align: right;
-}
-
 .robustness-section .page-width {
   width: min(1240px, calc(100% - 48px));
 }
@@ -1398,12 +1389,65 @@ td {
 }
 
 @media (max-width: 720px) {
-  .paper-result-note {
-    margin-top: 7px;
-    text-align: left;
-  }
-
   .robustness-section .page-width {
     width: calc(100% - 32px);
+  }
+}
+
+/* Balanced publication tables that stay readable as the page narrows. */
+.results-table {
+  table-layout: fixed;
+}
+
+.results-table th {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.results-table--real th:first-child,
+.results-table--mass th:first-child,
+.results-table--mass th:nth-child(2),
+.results-table--robustness th:first-child {
+  text-align: left;
+}
+
+.results-table--real th:first-child,
+.results-table--real td:first-child {
+  width: 20%;
+}
+
+.results-table--real th:not(:first-child),
+.results-table--real td:not(:first-child) {
+  width: 10%;
+}
+
+.results-table--mass .mass-col,
+.results-table--mass .terrain-col,
+.results-table--mass .metric-col {
+  width: 20%;
+}
+
+.results-table--robustness th:first-child,
+.results-table--robustness td:first-child {
+  width: 34%;
+}
+
+.results-table--robustness th:not(:first-child),
+.results-table--robustness td:not(:first-child) {
+  width: 22%;
+}
+
+@media (max-width: 720px) {
+  .results-table--real {
+    min-width: 900px;
+  }
+
+  .results-table--mass {
+    min-width: 700px;
+  }
+
+  .results-table--robustness {
+    min-width: 680px;
   }
 }
